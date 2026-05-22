@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-950 text-white font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-navy-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-navy-600 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-navy-500;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gold-500 hover:bg-gold-400 text-navy-900 font-semibold px-5 py-2.5 rounded-lg transition-all duration-150 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply bg-navy-700 hover:bg-navy-600 text-white font-medium px-4 py-2 rounded-lg transition-colors duration-150;
+  }
+
+  .card {
+    @apply bg-navy-800 border border-navy-700 rounded-xl;
+  }
+
+  .score-green {
+    @apply bg-emerald-900/60 text-emerald-300 border border-emerald-700/50;
+  }
+
+  .score-yellow {
+    @apply bg-amber-900/60 text-amber-300 border border-amber-700/50;
+  }
+
+  .score-red {
+    @apply bg-red-900/60 text-red-300 border border-red-700/50;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-medium;
+  }
+}

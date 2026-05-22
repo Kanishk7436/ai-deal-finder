@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+!.env.example
+
+# Database (contains real property data)
+backend/everest.db
+backend/*.db
+
+# Maricopa County raw data files (306MB, not for public repo)
+backend/data/
+backend/Apartment_Master/
+backend/Apartment_Master.zip
+backend/Rental_Registration/
+backend/Rental_Registration.zip
+backend/Sales_Affidavits/
+backend/Sales_Affidavits.zip
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
